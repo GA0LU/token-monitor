@@ -4,11 +4,17 @@
 
 *See how much of your Claude, OpenAI, Gemini and Grok limits is left, on macOS and Windows.*
 
-![Windows 版界面，示例数字](docs/windows.png)
+**macOS**（示例数字）
+
+<img src="docs/mac.png" width="640" alt="Mac 版主窗口">
+
+**Windows**（示例数字）
+
+![Windows 版界面](docs/windows.png)
 
 | | 形式 | 源码和说明 |
 |---|---|---|
-| macOS | 应用、菜单栏、桌面小组件 | 即将上传 |
+| macOS | 应用、菜单栏、桌面小组件 | [mac/](mac/) |
 | Windows | 半透明悬浮窗 | [windows/](windows/) |
 
 安装包在 [Releases](https://github.com/GA0LU/token-monitor/releases)。程序没有开发者签名，系统第一次打开时可能会拦截，处理方法见各自的说明。
@@ -24,4 +30,4 @@
 
 ## 许可证
 
-[MIT](LICENSE)。第三方许可见 [licenses/](licenses/) 和 [windows/THIRD-PARTY-NOTICES.md](windows/THIRD-PARTY-NOTICES.md)。
+[MIT](LICENSE)。第三方许可见 [licenses/](licenses/) 、[mac/Resources/Icons/LICENSE.txt](mac/Resources/Icons/LICENSE.txt) 和 [windows/THIRD-PARTY-NOTICES.md](windows/THIRD-PARTY-NOTICES.md)。
