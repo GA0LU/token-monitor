@@ -1,0 +1,12 @@
+.DS_Store
+.build/
+.swiftpm/
+DerivedData/
+bin/
+obj/
+dist/
+*.user
+*.log
+*.zip
+.env*
+auth.json
