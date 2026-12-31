@@ -1,0 +1,14 @@
+<Window x:Class="TokenMonitor.PromptWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        ThemeMode="System" Icon="app.ico" FontFamily="{StaticResource UiFont}" FontSize="14" Width="460" SizeToContent="Height" ResizeMode="NoResize"
+        WindowStartupLocation="CenterScreen" Topmost="True" ShowInTaskbar="True">
+  <StackPanel Margin="24">
+    <TextBlock x:Name="Body" TextWrapping="Wrap" LineHeight="21"/>
+    <DockPanel x:Name="CommandRow" Margin="0,16,0,0">
+      <Button x:Name="CopyButton" DockPanel.Dock="Right" Content="复制" Margin="8,0,0,0" Click="OnCopy"/>
+      <TextBox x:Name="Command" IsReadOnly="True" TextWrapping="Wrap" FontFamily="Cascadia Mono, Consolas" VerticalContentAlignment="Center"/>
+    </DockPanel>
+    <StackPanel x:Name="Choices" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,20,0,0"/>
+  </StackPanel>
+</Window>

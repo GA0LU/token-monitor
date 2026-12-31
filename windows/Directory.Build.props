@@ -1,0 +1,7 @@
+<Project>
+  <PropertyGroup>
+    <!-- 编译产物里不留本机路径 -->
+    <PathMap>$(MSBuildThisFileDirectory)=/_/</PathMap>
+    <DebugType Condition="'$(Configuration)' == 'Release'">none</DebugType>
+  </PropertyGroup>
+</Project>

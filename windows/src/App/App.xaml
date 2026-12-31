@@ -1,0 +1,42 @@
+<Application x:Class="TokenMonitor.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:TokenMonitor"
+             ShutdownMode="OnExplicitShutdown">
+  <Application.Resources>
+    <!-- 西文和数字用 Segoe UI，中文用微软雅黑 UI。不指定中文字体的话，系统可能换成别的字体。 -->
+    <FontFamily x:Key="UiFont">Segoe UI Variable Text, Segoe UI, Microsoft YaHei UI, Microsoft YaHei</FontFamily>
+    <FontFamily x:Key="NumberFont">Segoe UI Variable Display, Segoe UI, Microsoft YaHei UI, Microsoft YaHei</FontFamily>
+
+    <Style TargetType="ToolTip">
+      <Setter Property="FontFamily" Value="{StaticResource UiFont}"/>
+      <Setter Property="FontSize" Value="13"/>
+      <Setter Property="Foreground" Value="{DynamicResource Primary}"/>
+      <Setter Property="Template">
+        <Setter.Value>
+          <ControlTemplate TargetType="ToolTip">
+            <Border Background="{DynamicResource Solid}" BorderBrush="{DynamicResource Hairline}" BorderThickness="1" CornerRadius="6" Padding="10,7">
+              <ContentPresenter><ContentPresenter.Resources><Style TargetType="TextBlock"><Setter Property="LineHeight" Value="20"/><Setter Property="MaxWidth" Value="320"/><Setter Property="TextWrapping" Value="Wrap"/></Style></ContentPresenter.Resources></ContentPresenter>
+            </Border>
+          </ControlTemplate>
+        </Setter.Value>
+      </Setter>
+    </Style>
+
+    <DataTemplate DataType="{x:Type local:Icon}">
+      <Border Width="28" Height="28" CornerRadius="8" Background="{DynamicResource Tile}">
+        <Grid>
+          <Viewbox Width="17" Height="17">
+            <Canvas Width="24" Height="24">
+              <Path Data="{Binding Shape}" Fill="{DynamicResource Primary}"/>
+              <Image Source="{Binding Image}" Width="24" Height="24"/>
+            </Canvas>
+          </Viewbox>
+          <Border CornerRadius="8" Background="{Binding Tint}">
+            <TextBlock Text="{Binding Letter}" FontSize="14" Foreground="White" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+          </Border>
+        </Grid>
+      </Border>
+    </DataTemplate>
+  </Application.Resources>
+</Application>
